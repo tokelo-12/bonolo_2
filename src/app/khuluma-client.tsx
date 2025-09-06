@@ -130,7 +130,7 @@ export function KhulumaClient() {
     <Card className="w-full max-w-2xl shadow-2xl">
       <CardHeader className="text-center items-center">
         <TelkomLogo className="mb-4" />
-        <CardTitle className="text-3xl font-bold font-headline">AI Khuluma</CardTitle>
+        <CardTitle className="text-3xl font-bold font-headline">Bonolo</CardTitle>
         <CardDescription>Your AI-powered Telkom support assistant.</CardDescription>
       </CardHeader>
       <CardContent className="flex flex-col items-center gap-8 px-8">
