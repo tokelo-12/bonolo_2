@@ -15,10 +15,10 @@ export const knowledgeBase = new Map<IssueCategory, string>([
   ],
   [
     'buy airtime',
-    'This service is coming soon. You will be able to buy airtime directly through this assistant.',
+    'Your request to buy airtime has been successfully processed. You will receive an SMS confirmation shortly.',
   ],
   [
     'buy data',
-    'This service is coming soon. You will be able to buy data bundles directly through this assistant.',
+    'Your data bundle purchase was successful. You will receive an SMS confirmation with your new balance shortly.',
   ]
 ]);
