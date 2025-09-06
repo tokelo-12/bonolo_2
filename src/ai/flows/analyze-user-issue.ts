@@ -18,7 +18,7 @@ export type AnalyzeUserIssueInput = z.infer<typeof AnalyzeUserIssueInputSchema>;
 
 const AnalyzeUserIssueOutputSchema = z.object({
   category: z
-    .enum(['billing', 'technical support', 'general enquiry'])
+    .enum(['billing', 'technical support', 'general enquiry', 'buy airtime', 'buy data'])
     .describe('The category of the user issue.'),
 });
 export type AnalyzeUserIssueOutput = z.infer<typeof AnalyzeUserIssueOutputSchema>;
@@ -31,7 +31,7 @@ const analyzeUserIssuePrompt = ai.definePrompt({
   name: 'analyzeUserIssuePrompt',
   input: {schema: AnalyzeUserIssueInputSchema},
   output: {schema: AnalyzeUserIssueOutputSchema},
-  prompt: `You are an AI assistant tasked with categorizing user queries into one of the following categories: billing, technical support, or general enquiry.
+  prompt: `You are an AI assistant tasked with categorizing user queries into one of the following categories: billing, technical support, general enquiry, buy airtime, or buy data.
 
   Analyze the following user query and determine the most appropriate category.
 

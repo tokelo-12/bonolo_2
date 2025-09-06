@@ -1,4 +1,4 @@
-export type IssueCategory = 'billing' | 'technical support' | 'general enquiry';
+export type IssueCategory = 'billing' | 'technical support' | 'general enquiry' | 'buy airtime' | 'buy data';
 
 export const knowledgeBase = new Map<IssueCategory, string>([
   [
@@ -13,4 +13,12 @@ export const knowledgeBase = new Map<IssueCategory, string>([
     'general enquiry',
     "I can answer general questions about Telkom's products and services. Please state your question, and I will do my best to provide an answer.",
   ],
+  [
+    'buy airtime',
+    'This service is coming soon. You will be able to buy airtime directly through this assistant.',
+  ],
+  [
+    'buy data',
+    'This service is coming soon. You will be able to buy data bundles directly through this assistant.',
+  ]
 ]);

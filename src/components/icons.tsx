@@ -85,8 +85,52 @@ export function GeneralEnquiryIcon(props: SVGProps<SVGSVGElement>) {
   );
 }
 
+export function AirtimeIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      {...props}
+    >
+      <path d="M12 2L12 22" />
+      <path d="M17 5L7 15" />
+      <path d="M7 5L17 15" />
+    </svg>
+  );
+}
+
+export function DataIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      {...props}
+    >
+      <path d="M2 12h20" />
+      <path d="M12 2v20" />
+    </svg>
+  );
+}
+
+
 export const CategoryIcons: Record<string, (props: SVGProps<SVGSVGElement>) => JSX.Element> = {
   billing: BillingIcon,
   'technical support': TechnicalSupportIcon,
   'general enquiry': GeneralEnquiryIcon,
+  'buy airtime': AirtimeIcon,
+  'buy data': DataIcon,
 };
