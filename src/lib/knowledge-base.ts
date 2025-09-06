@@ -7,10 +7,10 @@ export const knowledgeBase = new Map<IssueCategory, string>([
   ],
   [
     'technical support',
-    'If you are experiencing technical issues, a good first step is to restart your router and device. If the problem persists, you can log a fault on our website or through the Telkom app. You can also say "log a fault" to get help with that.',
+    "For technical issues, please first try to solve the problem by restarting your device and router. If the issue continues, I can help you log a fault. Just say 'log a fault' and I will guide you through the process.",
   ],
   [
     'general enquiry',
-    'For general enquiries, please visit our website at telkom.co.za. You can find information about our products, services, and frequently asked questions there. Feel free to ask another question if you need something specific.',
+    "I can answer general questions about Telkom's products and services. Please state your question, and I will do my best to provide an answer.",
   ],
 ]);
