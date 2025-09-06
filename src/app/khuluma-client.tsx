@@ -17,7 +17,7 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { Badge } from '@/components/ui/badge';
 import { cn } from '@/lib/utils';
-import { Mic, MicOff, Loader2, Circle, CheckCircle, RotateCcw, AlertCircle, Play } from 'lucide-react';
+import { Mic, MicOff, Loader2, Circle, CheckCircle, RotateCcw, AlertCircle, Play, Podcast } from 'lucide-react';
 
 type Status = 'idle' | 'recording' | 'processing' | 'success' | 'error';
 
@@ -149,7 +149,12 @@ export function KhulumaClient() {
           </Button>
           <div className="h-6 text-center">
             {isRecording && <p className="text-lg font-medium tabular-nums">Recording... {String(Math.floor(recordingTime / 60)).padStart(2, '0')}:{String(recordingTime % 60).padStart(2, '0')}</p>}
-            {status === 'idle' && <p className="text-muted-foreground">Press the button and speak</p>}
+            {status === 'idle' && (
+              <p className="flex items-center gap-2 text-muted-foreground">
+                <Podcast className="h-5 w-5" />
+                Press the button and speak
+              </p>
+            )}
           </div>
         </div>
 
