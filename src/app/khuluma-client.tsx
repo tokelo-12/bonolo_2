@@ -10,7 +10,7 @@ import { analyzeUserIssue } from '@/ai/flows/analyze-user-issue';
 import { generateResponseInDetectedLanguage } from '@/ai/flows/generate-response-in-detected-language';
 import { convertResponseToSpeech } from '@/ai/flows/convert-response-to-speech';
 import { knowledgeBase, type IssueCategory } from '@/lib/knowledge-base';
-import { CategoryIcons, TelkomLogo } from '@/components/icons';
+import { CategoryIcons, TelkomLogo, AiIcon } from '@/components/icons';
 
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
@@ -129,8 +129,11 @@ export function KhulumaClient() {
   return (
     <Card className="w-full max-w-2xl shadow-2xl">
       <CardHeader className="text-center items-center">
-        <TelkomLogo className="mb-4" />
-        <CardTitle className="text-3xl font-bold font-headline">Bonolo</CardTitle>
+        <TelkomLogo className="mb-2" />
+        <div className="flex items-center gap-2">
+          <AiIcon />
+          <CardTitle className="text-3xl font-bold font-headline">Bonolo</CardTitle>
+        </div>
         <CardDescription>Your AI-powered Telkom support assistant.</CardDescription>
       </CardHeader>
       <CardContent className="flex flex-col items-center gap-8 px-8">

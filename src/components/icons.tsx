@@ -1,19 +1,19 @@
+import { Sparkles } from 'lucide-react';
 import type { SVGProps } from 'react';
 
 export function TelkomLogo(props: SVGProps<SVGSVGElement>) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 300 100"
+      viewBox="0 0 200 60"
       width="150"
-      height="50"
+      height="45"
       aria-label="Telkom Logo"
       {...props}
     >
-      <circle cx="50" cy="50" r="50" fill="#29ABE2" />
       <text
-        x="110"
-        y="68"
+        x="0"
+        y="48"
         fontFamily="'PT Sans', sans-serif"
         fontSize="50"
         fontWeight="bold"
@@ -23,6 +23,16 @@ export function TelkomLogo(props: SVGProps<SVGSVGElement>) {
       </text>
     </svg>
   );
+}
+
+export function AiIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <Sparkles
+      className="h-8 w-8 text-primary"
+      aria-label="AI Icon"
+      {...props}
+     />
+  )
 }
 
 export function BillingIcon(props: SVGProps<SVGSVGElement>) {
