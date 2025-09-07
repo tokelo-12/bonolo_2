@@ -129,7 +129,6 @@ export function KhulumaClient() {
   return (
     <Card className="w-full max-w-2xl shadow-2xl">
       <CardHeader className="text-center items-center">
-        <TelkomLogo className="mb-2" />
         <div className="flex items-center gap-2">
           <AiIcon />
           <CardTitle className="text-3xl font-bold font-headline">Bonolo</CardTitle>
@@ -216,7 +215,8 @@ export function KhulumaClient() {
           </div>
         )}
       </CardContent>
-      <CardFooter className="justify-center">
+      <CardFooter className="justify-between items-center">
+        <TelkomLogo />
         {(status === 'success' || status === 'error') && !isPending && (
             <Button variant="outline" onClick={resetState}>
                 <RotateCcw className="mr-2 h-4 w-4" /> Start Over
